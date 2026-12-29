@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>AY. Design — استوديو تصميم جرافيك إبداعي | هوية بصرية وسوشيال ميديا</title>
-<meta name="description" content="AY. Design استوديو تصميم جرافيك متخصص في الهوية البصرية، تصميم السوشيال ميديا، المطبوعات، والعروض التقديمية. خبرة أكثر من 10 سنوات وخدمة أكثر من 50 علامة تجارية.">
+<meta name="description" content="AY. Design استوديو تصميم جرافيك متخصص في الهوية البصرية، تصميم السوشيال ميديا، المطبوعات، والعروض التقديمية. خبرة أكثر من 12 سنة وخدمة أكثر من 50 علامة تجارية.">
 <meta name="keywords" content="تصميم جرافيك, هوية بصرية, تصميم سوشيال ميديا, استوديو تصميم, تصميم شعارات, مطبوعات, عروض تقديمية, تصميم بالذكاء الاصطناعي, AI Design, AI Art, Midjourney, تصميم ذكي, جرافيك ديزاين, مصمم جرافيك, تصميم لوقو, تصميم براند, تصميم بروشور, تصميم كتالوج, تصميم بوستر, تصميم بانر, رابّ سيارات, تصميم مطعم, تصميم متجر, تصميم قائمة طعام, تصميم انفوجرافيك, تصميم إعلانات, تصميم مواقع, تصميم موقع الكتروني, تصميم صفحات هبوط, تطوير مواقع, web design, website design, landing page design, مصمم سعودي, استوديو جرافيك, AY Design, Ayman Design, graphic design, brand identity, logo design, visual identity, social media design, print design, presentation design, AI graphic design, creative studio, branding studio">
 <meta name="author" content="أيمن الأستاذ — AY. Design">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -139,6 +139,11 @@ img{display:block;max-width:100%}
 .body{color:var(--mute);font-size:15px;line-height:1.85;max-width:52ch}
 .body b{color:var(--fg);font-weight:500}
 em{font-style:normal;color:var(--lime)}
+
+/* the headline's full stop is the brand dot from the film — it glows, slowly */
+@keyframes dotGlow{0%,100%{text-shadow:0 0 18px rgba(200,255,60,.55)}50%{text-shadow:0 0 42px rgba(200,255,60,.95)}}
+.hero-dot{animation:dotGlow 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.hero-dot{animation:none}}
 
 /* ---------- Header ---------- */
 .hdr{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;
@@ -466,9 +471,9 @@ a:hover .ico .ay-h{transform:translate(1.2px,-1.6px);filter:drop-shadow(0 0 3px 
 <section class="scene hero" aria-label="AY Design">
   <div class="bg"><img src="v3-img/hero.jpg" alt="شعار AY المضيء في غرفة مظلمة — AY. Design" fetchpriority="high" width="1920" height="1080"></div>
   <div class="scene-in">
-    <div class="k mono"><span class="dot"></span><span class="t" data-ar="استوديو تصميم إبداعي · الرياض" data-en="Creative Studio · Riyadh">استوديو تصميم إبداعي · الرياض</span></div>
+    <div class="k mono"><span class="dot"></span><span class="t" data-ar="استوديو تصميم إبداعي · الرياض · أكثر من ١٢ سنة" data-en="Creative Studio · Riyadh · 12+ years">استوديو تصميم إبداعي · الرياض · أكثر من ١٢ سنة</span></div>
     <div>
-      <h1 class="d1" data-html-ar="نصمم هويتك<br>وكل ما <span class='rot lime' id='rot'>تنشره</span>" data-html-en="We design your brand<br>and all you <span class='rot lime' id='rot'>publish</span>">نصمم هويتك<br>وكل ما <span class="rot lime" id="rot">تنشره</span></h1>
+      <h1 class="d1" data-html-ar="كل فكرة<br>تبدأ بنقطة<span class='lime hero-dot'>.</span>" data-html-en="Every idea<br>starts with a dot<span class='lime hero-dot'>.</span>">كل فكرة<br>تبدأ بنقطة<span class="lime hero-dot">.</span></h1>
     </div>
   </div>
   <div class="scroll mono"><i></i><span class="t" data-ar="مرّر" data-en="Scroll">مرّر</span></div>
@@ -501,11 +506,11 @@ a:hover .ico .ay-h{transform:translate(1.2px,-1.6px);filter:drop-shadow(0 0 3px 
     <div class="about-lead">
     <span class="mono"><span class="lime">01</span> — <span class="t" data-ar="من نحن" data-en="About">من نحن</span></span>
     <h2 class="d2" data-html-ar="البساطة<br><span class='grey'>هي المفتاح</span><span class='lime'>.</span>" data-html-en="Simplicity<br><span class='grey'>is the key</span><span class='lime'>.</span>">البساطة<br><span class="grey">هي المفتاح</span><span class="lime">.</span></h2>
-    <p class="body" data-html-ar="<b>AY. Design — استوديو تصميم جرافيك إبداعي.</b> نبني هويات بصرية قوية، ونصمم حملات سوشيال ميديا جذابة، وننتج مطبوعات احترافية وعروضاً تقديمية مؤثرة. بخبرة تتجاوز ١٠ سنوات وخدمة أكثر من ٥٠ علامة تجارية، نحوّل الأفكار إلى قصص بصرية تلهم وتحقق النتائج." data-html-en="<b>AY. Design — a creative graphic design studio.</b> We build powerful brand identities, craft engaging social campaigns, and produce professional print and impactful presentations. With over 10 years of experience and 50+ brands served, we turn ideas into visual stories that inspire and deliver."><b>AY. Design — استوديو تصميم جرافيك إبداعي.</b> نبني هويات بصرية قوية، ونصمم حملات سوشيال ميديا جذابة، وننتج مطبوعات احترافية وعروضاً تقديمية مؤثرة. بخبرة تتجاوز ١٠ سنوات وخدمة أكثر من ٥٠ علامة تجارية، نحوّل الأفكار إلى قصص بصرية تلهم وتحقق النتائج.</p>
+    <p class="body" data-html-ar="<b>AY. Design — استوديو تصميم جرافيك إبداعي.</b> نبني هويات بصرية قوية، ونصمم حملات سوشيال ميديا جذابة، وننتج مطبوعات احترافية وعروضاً تقديمية مؤثرة. بخبرة تتجاوز ١٢ سنة وخدمة أكثر من ٥٠ علامة تجارية، نحوّل الأفكار إلى قصص بصرية تلهم وتحقق النتائج." data-html-en="<b>AY. Design — a creative graphic design studio.</b> We build powerful brand identities, craft engaging social campaigns, and produce professional print and impactful presentations. With over 12 years of experience and 50+ brands served, we turn ideas into visual stories that inspire and deliver."><b>AY. Design — استوديو تصميم جرافيك إبداعي.</b> نبني هويات بصرية قوية، ونصمم حملات سوشيال ميديا جذابة، وننتج مطبوعات احترافية وعروضاً تقديمية مؤثرة. بخبرة تتجاوز ١٢ سنة وخدمة أكثر من ٥٠ علامة تجارية، نحوّل الأفكار إلى قصص بصرية تلهم وتحقق النتائج.</p>
     <div class="tools"><span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>Lightroom</span><span>PowerPoint</span></div>
     </div>
     <div class="stats" dir="ltr">
-      <div><i></i><b data-to="10" data-suffix="+">10<span>+</span></b><span class="mono t" data-ar="سنوات خبرة" data-en="Years">سنوات خبرة</span></div>
+      <div><i></i><b data-to="12" data-suffix="+">12<span>+</span></b><span class="mono t" data-ar="سنوات خبرة" data-en="Years">سنوات خبرة</span></div>
       <div><i></i><b data-to="50" data-suffix="+">50<span>+</span></b><span class="mono t" data-ar="علامة تجارية" data-en="Brands">علامة تجارية</span></div>
       <div><i></i><b data-to="6">6</b><span class="mono t" data-ar="خدمات أساسية" data-en="Services">خدمات أساسية</span></div>
       <div><i></i><b class="inf"><span>&#8734;</span></b><span class="mono t" data-ar="رؤية إبداعية" data-en="Vision">رؤية إبداعية</span></div>
@@ -818,19 +823,16 @@ a:hover .ico .ay-h{transform:translate(1.2px,-1.6px);filter:drop-shadow(0 0 3px 
 
   /* ---------- language ---------- */
   var langBtn = document.getElementById('lang');
-  var rotAr = ["تنشره","تطبعه","تعرضه","تبثّه","تبنيه"];
-  var rotEn = ["publish","print","present","broadcast","build"];
-  var words = rotAr, lang = 'ar';
+  var lang = 'ar';
 
   function apply(l){
-    lang = l; words = (l === 'ar') ? rotAr : rotEn;
+    lang = l;
     root.setAttribute('data-lang', l);
     root.lang = l;
     root.dir = (l === 'ar') ? 'rtl' : 'ltr';
     document.querySelectorAll('[data-ar]').forEach(function(e){ e.textContent = e.getAttribute('data-' + l); });
     document.querySelectorAll('[data-html-ar]').forEach(function(e){ e.innerHTML = e.getAttribute('data-html-' + l); });
     langBtn.textContent = (l === 'ar') ? 'EN' : 'ع';
-    rotIdx = 0; var r = document.getElementById('rot'); if(r) r.textContent = words[0];
   }
   var saved = 'ar';
   try { saved = localStorage.getItem('ay-lang') || 'ar'; } catch(e){}
@@ -841,16 +843,6 @@ a:hover .ico .ay-h{transform:translate(1.2px,-1.6px);filter:drop-shadow(0 0 3px 
     try { localStorage.setItem('ay-lang', next); } catch(e){}
   });
 
-  /* ---------- rotating hero word ---------- */
-  var rotIdx = 0;
-  setInterval(function(){
-    var r = document.getElementById('rot');
-    if(!r) return;
-    rotIdx = (rotIdx + 1) % words.length;
-    r.style.opacity = 0;
-    setTimeout(function(){ r.textContent = words[rotIdx]; r.style.opacity = 1; }, 320);
-  }, 2800);
-  (function(){ var r = document.getElementById('rot'); if(r) r.style.transition = 'opacity .32s'; })();
 
   /* ---------- header + mobile menu ---------- */
   var hdr = document.getElementById('hdr');
