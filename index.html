@@ -271,6 +271,25 @@ em{font-style:normal;color:var(--lime)}
 .services .img img{width:100%;height:100%;object-fit:cover}
 
 
+
+/* ---------- Intro film (click to load) ---------- */
+.reel{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,72px);
+  align-items:center;padding:clamp(72px,10vw,140px) var(--pad);border-top:1px solid var(--line)}
+.reel-in{display:grid;gap:20px}
+.reel-stage{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.reel-play{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;position:relative;line-height:0}
+.reel-play img{width:100%;height:auto;transition:transform 1.2s cubic-bezier(.16,1,.3,1),opacity .4s;opacity:.85}
+.reel-play:hover img{transform:scale(1.03);opacity:1}
+.reel-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:#000;background:var(--lime);
+  box-shadow:0 0 0 0 rgba(200,255,60,.45);transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s}
+[dir="rtl"] .reel-btn svg{transform:scaleX(-1)}
+.reel-play:hover .reel-btn{transform:translate(-50%,-50%) scale(1.09);box-shadow:0 0 42px rgba(200,255,60,.5)}
+.reel-hint{position:absolute;inset-inline-start:16px;bottom:14px;line-height:1.4;color:var(--fg);
+  background:rgba(12,12,13,.7);backdrop-filter:blur(8px);padding:7px 12px;border-radius:999px}
+.reel-stage video{width:100%;height:auto;display:block;border-radius:8px}
+@media (max-width:1000px){.reel{grid-template-columns:1fr}.reel-btn{width:64px;height:64px}}
+
 /* ---------- Film interlude ---------- */
 .film{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;border-top:1px solid var(--line)}
 .film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-2}
@@ -439,6 +458,7 @@ a:hover .ico .ay-h{transform:translate(1.2px,-1.6px);filter:drop-shadow(0 0 3px 
     <a href="#about" class="t" data-ar="من نحن" data-en="About">من نحن</a>
     <a href="#services" class="t" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
     <a href="work.html" class="t" data-ar="أعمالنا" data-en="Work">أعمالنا</a>
+    <a href="#film" class="t" data-ar="الفيلم" data-en="Film">الفيلم</a>
     <a href="#clients" class="t" data-ar="العملاء" data-en="Clients">العملاء</a>
     <a href="#process" class="t" data-ar="كيف نشتغل" data-en="Process">كيف نشتغل</a>
     <a href="#articles" class="t" data-ar="مقالات" data-en="Articles">مقالات</a>
@@ -515,6 +535,28 @@ a:hover .ico .ay-h{transform:translate(1.2px,-1.6px);filter:drop-shadow(0 0 3px 
       <div><i></i><b data-to="6">6</b><span class="mono t" data-ar="خدمات أساسية" data-en="Services">خدمات أساسية</span></div>
       <div><i></i><b class="inf"><span>&#8734;</span></b><span class="mono t" data-ar="رؤية إبداعية" data-en="Vision">رؤية إبداعية</span></div>
     </div>
+  </div>
+</section>
+
+<!-- ============ INTRO FILM ============ -->
+<section class="reel" id="film" aria-label="فيلم تعريفي — AY. Design">
+  <div class="reel-in rv">
+    <span class="mono"><span class="dot"></span> <span class="t" data-ar="فيلم تعريفي · ٤٥ ثانية" data-en="Studio film · 45 seconds">فيلم تعريفي · ٤٥ ثانية</span></span>
+    <h2 class="d3" data-html-ar="شوف الاستوديو<br><span class='grey'>في ٤٥ ثانية</span><span class='lime'>.</span>" data-html-en="See the studio<br><span class='grey'>in 45 seconds</span><span class='lime'>.</span>">شوف الاستوديو<br><span class="grey">في ٤٥ ثانية</span><span class="lime">.</span></h2>
+    <p class="body" data-ar="من الفكرة إلى العلامة: العملاء، الفعاليات، الهويات، والمطبوعات — في فيلم واحد." data-en="From idea to brand: the clients, the events, the identities and the print — in one film.">من الفكرة إلى العلامة: العملاء، الفعاليات، الهويات، والمطبوعات — في فيلم واحد.</p>
+  </div>
+
+  <!-- nothing downloads until the poster is clicked -->
+  <div class="reel-stage rv s1">
+    <button class="reel-play" type="button" id="reelPlay"
+            data-src="ay-intro.mp4"
+            aria-label="تشغيل الفيلم التعريفي لـ AY. Design، 45 ثانية، بصوت">
+      <img src="ay-intro-poster.jpg" alt="لقطة من فيلم AY. Design التعريفي — أعمال هوية بصرية" loading="lazy" width="1600" height="900">
+      <span class="reel-btn" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+      </span>
+      <span class="reel-hint mono t" data-ar="اضغط للتشغيل · بصوت" data-en="Click to play · with sound">اضغط للتشغيل · بصوت</span>
+    </button>
   </div>
 </section>
 
@@ -874,6 +916,24 @@ a:hover .ico .ay-h{transform:translate(1.2px,-1.6px);filter:drop-shadow(0 0 3px 
     var p = fv.play(); if (p && p.catch) p.catch(function(){});
   }
 
+
+
+  /* ---------- intro film: swap the poster for a real player on click ---------- */
+  var reel = document.getElementById('reelPlay');
+  if (reel){
+    reel.addEventListener('click', function(){
+      var v = document.createElement('video');
+      v.src = reel.getAttribute('data-src');
+      v.controls = true;
+      v.autoplay = true;
+      v.playsInline = true;
+      v.setAttribute('poster', 'ay-intro-poster.jpg');
+      reel.parentNode.replaceChild(v, reel);
+      var play = v.play();
+      /* if the browser refuses sound, fall back to muted rather than silence */
+      if (play && play.catch) play.catch(function(){ v.muted = true; v.play(); });
+    }, {once:true});
+  }
 
   /* ---------- stats count up ---------- */
   var stats = document.querySelector('.stats');
